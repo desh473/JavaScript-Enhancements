@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1400" role="img" aria-labelledby="title desc">
+<title id="title">DeshAloof visual identity artwork</title>
+<desc id="desc">Abstract cinematic artwork with warm light, a dark horizon and the DeshAloof monogram.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#171717"/><stop offset=".55" stop-color="#34302a"/><stop offset="1" stop-color="#0c0c0c"/></linearGradient>
+  <radialGradient id="glow"><stop offset="0" stop-color="#e2b77e" stop-opacity=".9"/><stop offset="1" stop-color="#d6a76a" stop-opacity="0"/></radialGradient>
+  <linearGradient id="beam" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f1d4a5" stop-opacity=".35"/><stop offset="1" stop-color="#f1d4a5" stop-opacity="0"/></linearGradient>
+</defs>
+<rect width="1200" height="1400" fill="url(#bg)"/>
+<circle cx="770" cy="440" r="430" fill="url(#glow)"/>
+<path d="M0 980 520 500 1200 1100V1400H0Z" fill="#101010" opacity=".88"/>
+<path d="M0 0H1200L570 1000Z" fill="url(#beam)"/>
+<path d="M0 1130Q300 1030 600 1130T1200 1110V1400H0Z" fill="#0a0a0a"/>
+<g fill="none" stroke="#d6a76a" stroke-opacity=".55"><circle cx="770" cy="440" r="300"/><circle cx="770" cy="440" r="340"/></g>
+<text x="90" y="1180" fill="#f4f1eb" font-family="Arial,sans-serif" font-size="116" font-weight="700" letter-spacing="-8">D.</text>
+<text x="100" y="1240" fill="#d6a76a" font-family="Arial,sans-serif" font-size="24" letter-spacing="12">DESHALOOF PRODUCTIONS</text>
+</svg>
